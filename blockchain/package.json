@@ -1,0 +1,31 @@
+{
+  "name": "nextchain-blockchain",
+  "version": "1.0.0",
+  "description": "NextChain Blockchain Smart Contracts",
+  "main": "truffle-config.js",
+  "scripts": {
+    "compile": "truffle compile",
+    "migrate": "truffle migrate --network development",
+    "test": "truffle test",
+    "console": "truffle console --network development",
+    "dev": "truffle develop"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "supply-chain",
+    "smart-contracts"
+  ],
+  "author": "NextChain Team",
+  "license": "MIT",
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3",
+    "truffle": "^5.11.5",
+    "web3": "^1.10.0"
+  },
+  "devDependencies": {
+    "@truffle/hdwallet-provider": "^2.1.12",
+    "chai": "^4.3.7",
+    "chai-as-promised": "^7.1.1"
+  }
+}
